@@ -59,6 +59,14 @@ export const AUTO_SCHEDULED_EVENTS: AutoScheduledEvent[] = [
         "rightKo": "Ion Cutelaba",
         "weight": "Light Heavyweight",
         "section": "announced"
+      },
+      {
+        "left": "Luke Riley",
+        "leftKo": "Luke Riley",
+        "right": "Gabriel Santos",
+        "rightKo": "Gabriel Santos",
+        "weight": "Featherweight",
+        "section": "announced"
       }
     ]
   },
