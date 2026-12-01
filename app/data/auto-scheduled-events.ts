@@ -29,19 +29,19 @@ export const AUTO_SCHEDULED_EVENTS: AutoScheduledEvent[] = [
         "section": "announced"
       },
       {
+        "left": "Luke Riley",
+        "leftKo": "Luke Riley",
+        "right": "Gabriel Santos",
+        "rightKo": "Gabriel Santos",
+        "weight": "Featherweight",
+        "section": "announced"
+      },
+      {
         "left": "Levan Chokheli",
         "leftKo": "Levan Chokheli",
         "right": "Islam Dulatov",
         "rightKo": "Islam Dulatov",
         "weight": "Welterweight",
-        "section": "announced"
-      },
-      {
-        "left": "Serghei Spivac",
-        "leftKo": "Serghei Spivac",
-        "right": "Mario Pinto",
-        "rightKo": "Mario Pinto",
-        "weight": "Heavyweight",
         "section": "announced"
       },
       {
@@ -58,14 +58,6 @@ export const AUTO_SCHEDULED_EVENTS: AutoScheduledEvent[] = [
         "right": "Ion Cutelaba",
         "rightKo": "Ion Cutelaba",
         "weight": "Light Heavyweight",
-        "section": "announced"
-      },
-      {
-        "left": "Luke Riley",
-        "leftKo": "Luke Riley",
-        "right": "Gabriel Santos",
-        "rightKo": "Gabriel Santos",
-        "weight": "Featherweight",
         "section": "announced"
       }
     ]
