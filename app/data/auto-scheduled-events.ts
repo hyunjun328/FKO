@@ -100,7 +100,7 @@ export const AUTO_SCHEDULED_EVENTS: AutoScheduledEvent[] = [
         "leftKo": "Damian Pinas",
         "right": "Baisangur Susurkaev",
         "rightKo": "Baisangur Susurkaev",
-        "weight": "Middleweight",
+        "weight": "Light Heavyweight",
         "section": "announced"
       },
       {
@@ -462,12 +462,12 @@ export const AUTO_SCHEDULED_EVENTS: AutoScheduledEvent[] = [
     ]
   },
   {
-    "id": "ufcstats-2027-02-13-pyfer-vs-nickal",
+    "id": "ufcstats-2027-02-14-pyfer-vs-nickal",
     "title": "Pyfer vs Nickal",
-    "date": "2027-02-13",
+    "date": "2027-02-14",
     "sourceUrl": "https://www.ufc.com/event/ufc-fight-night-february-13-2027",
-    "startUtc": "2027-02-13T22:00:00Z",
-    "prelimsUtc": "2027-02-13T20:00:00Z",
+    "startUtc": "2027-02-14T01:00:00Z",
+    "prelimsUtc": "2027-02-13T22:00:00Z",
     "venue": "Rocket Arena Cleveland , OH United States",
     "bouts": [
       {
