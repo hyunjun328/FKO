@@ -4,8 +4,8 @@ export type AutoScheduledEvent = { id: string; title: string; date: string; sour
 
 export const AUTO_SCHEDULED_EVENTS: AutoScheduledEvent[] = [
   {
-    "id": "ufcstats-2026-12-05-adesanya-vs-magomedov",
-    "title": "Adesanya vs Magomedov",
+    "id": "ufcstats-2026-12-05-adesanya-vs-kopylov",
+    "title": "Adesanya vs Kopylov",
     "date": "2026-12-05",
     "sourceUrl": "https://www.ufc.com/event/ufc-fight-night-december-05-2026",
     "startUtc": "2026-12-05T18:00:00Z",
@@ -15,8 +15,8 @@ export const AUTO_SCHEDULED_EVENTS: AutoScheduledEvent[] = [
       {
         "left": "Israel Adesanya",
         "leftKo": "Israel Adesanya",
-        "right": "Shara Magomedov",
-        "rightKo": "Shara Magomedov",
+        "right": "Roman Kopylov",
+        "rightKo": "Roman Kopylov",
         "weight": "Middleweight",
         "section": "main"
       },
@@ -98,8 +98,8 @@ export const AUTO_SCHEDULED_EVENTS: AutoScheduledEvent[] = [
       {
         "left": "Damian Pinas",
         "leftKo": "Damian Pinas",
-        "right": "Baisangur Susurkaev",
-        "rightKo": "Baisangur Susurkaev",
+        "right": "Chris Ewert",
+        "rightKo": "Chris Ewert",
         "weight": "Light Heavyweight",
         "section": "announced"
       },
