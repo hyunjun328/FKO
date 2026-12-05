@@ -4,65 +4,6 @@ export type AutoScheduledEvent = { id: string; title: string; date: string; sour
 
 export const AUTO_SCHEDULED_EVENTS: AutoScheduledEvent[] = [
   {
-    "id": "ufcstats-2026-12-05-adesanya-vs-kopylov",
-    "title": "Adesanya vs Kopylov",
-    "date": "2026-12-05",
-    "sourceUrl": "https://www.ufc.com/event/ufc-fight-night-december-05-2026",
-    "startUtc": "2026-12-05T18:00:00Z",
-    "prelimsUtc": "2026-12-05T15:00:00Z",
-    "venue": "The Venue Riyadh Saudi Arabia",
-    "bouts": [
-      {
-        "left": "Israel Adesanya",
-        "leftKo": "Israel Adesanya",
-        "right": "Roman Kopylov",
-        "rightKo": "Roman Kopylov",
-        "weight": "Middleweight",
-        "section": "main"
-      },
-      {
-        "left": "Ian Machado Garry",
-        "leftKo": "Ian Machado Garry",
-        "right": "Yaroslav Amosov",
-        "rightKo": "Yaroslav Amosov",
-        "weight": "Welterweight",
-        "section": "announced"
-      },
-      {
-        "left": "Luke Riley",
-        "leftKo": "Luke Riley",
-        "right": "Gabriel Santos",
-        "rightKo": "Gabriel Santos",
-        "weight": "Featherweight",
-        "section": "announced"
-      },
-      {
-        "left": "Levan Chokheli",
-        "leftKo": "Levan Chokheli",
-        "right": "Islam Dulatov",
-        "rightKo": "Islam Dulatov",
-        "weight": "Welterweight",
-        "section": "announced"
-      },
-      {
-        "left": "Mairon Santos",
-        "leftKo": "Mairon Santos",
-        "right": "Akbar Abdullaev",
-        "rightKo": "Akbar Abdullaev",
-        "weight": "Lightweight",
-        "section": "announced"
-      },
-      {
-        "left": "Magomed Tuchalov",
-        "leftKo": "Magomed Tuchalov",
-        "right": "Ion Cutelaba",
-        "rightKo": "Ion Cutelaba",
-        "weight": "Light Heavyweight",
-        "section": "announced"
-      }
-    ]
-  },
-  {
     "id": "ufcstats-2026-12-13-oliveira-vs-lopes",
     "title": "Oliveira vs Lopes",
     "date": "2026-12-13",
