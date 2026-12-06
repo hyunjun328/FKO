@@ -318,14 +318,6 @@ export const AUTO_SCHEDULED_EVENTS: AutoScheduledEvent[] = [
         "section": "announced"
       },
       {
-        "left": "Gable Steveson",
-        "leftKo": "Gable Steveson",
-        "right": "Terrance Chatman",
-        "rightKo": "Terrance Chatman",
-        "weight": "Heavyweight",
-        "section": "announced"
-      },
-      {
         "left": "Serhiy Sidey",
         "leftKo": "Serhiy Sidey",
         "right": "Louis Lee Scott",
