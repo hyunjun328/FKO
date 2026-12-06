@@ -318,6 +318,14 @@ export const AUTO_SCHEDULED_EVENTS: AutoScheduledEvent[] = [
         "section": "announced"
       },
       {
+        "left": "Gable Steveson",
+        "leftKo": "Gable Steveson",
+        "right": "Terrance Chatman",
+        "rightKo": "Terrance Chatman",
+        "weight": "Heavyweight",
+        "section": "announced"
+      },
+      {
         "left": "Serhiy Sidey",
         "leftKo": "Serhiy Sidey",
         "right": "Louis Lee Scott",
@@ -421,5 +429,14 @@ export const AUTO_SCHEDULED_EVENTS: AutoScheduledEvent[] = [
     "startUtc": "2027-02-20T22:00:00Z",
     "prelimsUtc": "2027-02-20T20:00:00Z",
     "venue": "Kia Center Orlando , FL United States"
+  },
+  {
+    "id": "ufcstats-2027-02-28-tbd-vs-tbd",
+    "title": "TBD vs TBD",
+    "date": "2027-02-28",
+    "sourceUrl": "https://www.ufc.com/event/ufc-fight-night-february-27-2027",
+    "startUtc": "2027-02-28T01:00:00Z",
+    "prelimsUtc": "2027-02-27T22:00:00Z",
+    "venue": "Meta APEX Las Vegas , NV United States"
   }
 ];
