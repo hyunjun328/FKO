@@ -379,8 +379,7 @@
   "Brian Ortega": {
     "src": "/fighters/brian-ortega.webp",
     "groups": [
-      "ranking",
-      "world-ranking"
+      "ranking"
     ],
     "wikidataId": "Q4964959",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Brian_Ortega_on_MMAnytt.jpg",
@@ -2027,8 +2026,7 @@
   "Nassourdine Imavov": {
     "src": "/fighters/nassourdine-imavov.webp",
     "groups": [
-      "ranking",
-      "world-ranking"
+      "ranking"
     ],
     "wikidataId": "Q107641405",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nassourdine_Imavov.jpg",
@@ -2299,18 +2297,6 @@
     "license": "Public domain",
     "licenseUrl": "https://commons.wikimedia.org/wiki/File:RichFranklin2.png",
     "file": "RichFranklin2.png"
-  },
-  "Rinat Fakhretdinov": {
-    "src": "/fighters/rinat-fakhretdinov.webp",
-    "groups": [
-      "world-ranking"
-    ],
-    "wikidataId": "Q97664397",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Akhmetshin,_Kapkaev_and_Fakhretdinov_(2021-02-04)_02.jpg",
-    "author": "Полномочное представительство РТ в РФ",
-    "license": "CC BY 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-    "file": "Akhmetshin, Kapkaev and Fakhretdinov (2021-02-04) 02.jpg"
   },
   "Rob Font": {
     "src": "/fighters/rob-font.webp",
