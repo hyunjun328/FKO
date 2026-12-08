@@ -37,19 +37,19 @@ export const AUTO_SCHEDULED_EVENTS: AutoScheduledEvent[] = [
         "section": "announced"
       },
       {
+        "left": "King Green",
+        "leftKo": "King Green",
+        "right": "Jared Gordon",
+        "rightKo": "Jared Gordon",
+        "weight": "Catchweight",
+        "section": "announced"
+      },
+      {
         "left": "Damian Pinas",
         "leftKo": "Damian Pinas",
         "right": "Chris Ewert",
         "rightKo": "Chris Ewert",
         "weight": "Light Heavyweight",
-        "section": "announced"
-      },
-      {
-        "left": "Kyler Phillips",
-        "leftKo": "Kyler Phillips",
-        "right": "Ethyn Ewing",
-        "rightKo": "Ethyn Ewing",
-        "weight": "Bantamweight",
         "section": "announced"
       }
     ]

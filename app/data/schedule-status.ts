@@ -1,2 +1,2 @@
 // 12시간마다 실행한 일정 수집 시각을 화면에 제공한다.
-export const SCHEDULE_CHECKED_AT = "2026-12-07T12:49:03.840Z";
+export const SCHEDULE_CHECKED_AT = "2026-12-08T04:01:36.515Z";
