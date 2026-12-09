@@ -2,7 +2,7 @@
 export type OfficialRankingSnapshot = { checkedAt: string; divisions: Record<string, { champion?: string; entries: string[] }>; mensP4p: string[]; womensP4p: string[] };
 
 export const OFFICIAL_RANKING_SNAPSHOT: OfficialRankingSnapshot = {
-  "checkedAt": "2026-12-07",
+  "checkedAt": "2026-12-09",
   "divisions": {
     "flyweight": {
       "champion": "Joshua Van",
@@ -20,8 +20,8 @@ export const OFFICIAL_RANKING_SNAPSHOT: OfficialRankingSnapshot = {
         "Sumudaerji",
         "Mitch Raposo",
         "Imanol Rodriguez",
-        "Rei Tsuruya",
-        "Charles Johnson"
+        "Jafel Filho",
+        "Rei Tsuruya"
       ]
     },
     "bantamweight": {
@@ -41,7 +41,7 @@ export const OFFICIAL_RANKING_SNAPSHOT: OfficialRankingSnapshot = {
         "Aiemann Zahabi",
         "Bryce Mitchell",
         "Marlon Vera",
-        "Raoni Barcelos"
+        "Pavel Andrusca"
       ]
     },
     "featherweight": {
@@ -100,8 +100,8 @@ export const OFFICIAL_RANKING_SNAPSHOT: OfficialRankingSnapshot = {
         "Leon Edwards",
         "Kamaru Usman",
         "Joaquin Buckley",
-        "Yaroslav Amosov",
-        "Jacobe Smith"
+        "Jacobe Smith",
+        "Yaroslav Amosov"
       ]
     },
     "middleweight": {
@@ -116,12 +116,12 @@ export const OFFICIAL_RANKING_SNAPSHOT: OfficialRankingSnapshot = {
         "Gregory Rodrigues",
         "Anthony Hernandez",
         "Ikram Aliskerov",
+        "Roman Kopylov",
         "Abus Magomedov",
-        "Israel Adesanya",
         "Christian Leroy Duncan",
         "Bo Nickal",
-        "Roman Kopylov",
-        "Edmen Shahbazyan"
+        "Israel Adesanya",
+        "Shara Magomedov"
       ]
     },
     "light-heavyweight": {
@@ -176,8 +176,8 @@ export const OFFICIAL_RANKING_SNAPSHOT: OfficialRankingSnapshot = {
         "Iasmin Lucindo",
         "Alexia Thainara",
         "Loopy Godinez",
-        "Yan Xiaonan",
         "Mizuki",
+        "Yan Xiaonan",
         "Tabatha Ricci",
         "Amanda Lemos",
         "Sam Hughes",
