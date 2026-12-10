@@ -418,6 +418,54 @@ export const AUTO_SCHEDULED_EVENTS: AutoScheduledEvent[] = [
         "rightKo": "Bo Nickal",
         "weight": "Middleweight",
         "section": "main"
+      },
+      {
+        "left": "Cody Garbrandt",
+        "leftKo": "Cody Garbrandt",
+        "right": "Carlos Vera",
+        "rightKo": "Carlos Vera",
+        "weight": "Bantamweight",
+        "section": "announced"
+      },
+      {
+        "left": "Jovan Leka",
+        "leftKo": "Jovan Leka",
+        "right": "Thomas Petersen",
+        "rightKo": "Thomas Petersen",
+        "weight": "Heavyweight",
+        "section": "announced"
+      },
+      {
+        "left": "Taner Trembley",
+        "leftKo": "Taner Trembley",
+        "right": "Manolo Zecchini",
+        "rightKo": "Manolo Zecchini",
+        "weight": "Featherweight",
+        "section": "announced"
+      },
+      {
+        "left": "Mitch Raposo",
+        "leftKo": "Mitch Raposo",
+        "right": "Alex Perez",
+        "rightKo": "Alex Perez",
+        "weight": "Flyweight",
+        "section": "announced"
+      },
+      {
+        "left": "Sean King III",
+        "leftKo": "Sean King III",
+        "right": "Ollie Schmid",
+        "rightKo": "Ollie Schmid",
+        "weight": "Featherweight",
+        "section": "announced"
+      },
+      {
+        "left": "Cezary Oleksiejczuk",
+        "leftKo": "Cezary Oleksiejczuk",
+        "right": "Ryan Loder",
+        "rightKo": "Ryan Loder",
+        "weight": "Middleweight",
+        "section": "announced"
       }
     ]
   },
