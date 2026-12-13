@@ -4,57 +4,6 @@ export type AutoScheduledEvent = { id: string; title: string; date: string; sour
 
 export const AUTO_SCHEDULED_EVENTS: AutoScheduledEvent[] = [
   {
-    "id": "ufcstats-2026-12-13-oliveira-vs-lopes",
-    "title": "Oliveira vs Lopes",
-    "date": "2026-12-13",
-    "sourceUrl": "https://www.ufc.com/event/ufc-335",
-    "startUtc": "2026-12-13T02:00:00Z",
-    "prelimsUtc": "2026-12-13T00:00:00Z",
-    "venue": "T-Mobile Arena Las Vegas , NV United States",
-    "bouts": [
-      {
-        "left": "Charles Oliveira",
-        "leftKo": "Charles Oliveira",
-        "right": "Diego Lopes",
-        "rightKo": "Diego Lopes",
-        "weight": "Lightweight",
-        "section": "main"
-      },
-      {
-        "left": "Alex Pereira",
-        "leftKo": "Alex Pereira",
-        "right": "Sergei Pavlovich",
-        "rightKo": "Sergei Pavlovich",
-        "weight": "Heavyweight",
-        "section": "announced"
-      },
-      {
-        "left": "Brandon Moreno",
-        "leftKo": "Brandon Moreno",
-        "right": "Charles Johnson",
-        "rightKo": "Charles Johnson",
-        "weight": "Flyweight",
-        "section": "announced"
-      },
-      {
-        "left": "King Green",
-        "leftKo": "King Green",
-        "right": "Jared Gordon",
-        "rightKo": "Jared Gordon",
-        "weight": "Catchweight",
-        "section": "announced"
-      },
-      {
-        "left": "Damian Pinas",
-        "leftKo": "Damian Pinas",
-        "right": "Chris Ewert",
-        "rightKo": "Chris Ewert",
-        "weight": "Light Heavyweight",
-        "section": "announced"
-      }
-    ]
-  },
-  {
     "id": "ufcstats-2027-01-17-rodriguez-vs-garcia",
     "title": "Rodriguez vs Garcia",
     "date": "2027-01-17",
@@ -273,8 +222,8 @@ export const AUTO_SCHEDULED_EVENTS: AutoScheduledEvent[] = [
     "title": "Van vs Kape",
     "date": "2027-01-31",
     "sourceUrl": "https://www.ufc.com/event/ufc-336",
-    "startUtc": "2027-01-31T02:00:00Z",
-    "prelimsUtc": "2027-01-31T00:00:00Z",
+    "startUtc": "2027-01-31T01:00:00Z",
+    "prelimsUtc": "2027-01-30T23:00:00Z",
     "venue": "Scotiabank Arena Toronto ON Canada",
     "bouts": [
       {
@@ -470,12 +419,12 @@ export const AUTO_SCHEDULED_EVENTS: AutoScheduledEvent[] = [
     ]
   },
   {
-    "id": "ufcstats-2027-02-20-tbd-vs-tbd",
+    "id": "ufcstats-2027-02-21-tbd-vs-tbd",
     "title": "TBD vs TBD",
-    "date": "2027-02-20",
+    "date": "2027-02-21",
     "sourceUrl": "https://www.ufc.com/event/ufc-337",
-    "startUtc": "2027-02-20T22:00:00Z",
-    "prelimsUtc": "2027-02-20T20:00:00Z",
+    "startUtc": "2027-02-21T01:00:00Z",
+    "prelimsUtc": "2027-02-20T23:00:00Z",
     "venue": "Kia Center Orlando , FL United States"
   },
   {
@@ -485,6 +434,15 @@ export const AUTO_SCHEDULED_EVENTS: AutoScheduledEvent[] = [
     "sourceUrl": "https://www.ufc.com/event/ufc-fight-night-february-27-2027",
     "startUtc": "2027-02-28T01:00:00Z",
     "prelimsUtc": "2027-02-27T22:00:00Z",
+    "venue": "Meta APEX Las Vegas , NV United States"
+  },
+  {
+    "id": "ufcstats-2027-03-07-tbd-vs-tbd",
+    "title": "TBD vs TBD",
+    "date": "2027-03-07",
+    "sourceUrl": "https://www.ufc.com/event/ufc-fight-night-march-06-2027",
+    "startUtc": "2027-03-07T01:00:00Z",
+    "prelimsUtc": "2027-03-06T22:00:00Z",
     "venue": "Meta APEX Las Vegas , NV United States"
   }
 ];
