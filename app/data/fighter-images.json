@@ -1687,18 +1687,6 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
     "file": "Marc-André Barriault.png"
   },
-  "Marcin Wojcik": {
-    "src": "/fighters/marcin-wojcik.webp",
-    "groups": [
-      "world-ranking"
-    ],
-    "wikidataId": "Q27429832",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Marcin_W%C3%B3jcik_(zawodnik_MMA).png",
-    "author": "MMA Flashback",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "file": "Marcin Wójcik (zawodnik MMA).png"
-  },
   "Marcos Rogerio de Lima": {
     "src": "/fighters/marcos-rogerio-de-lima.webp",
     "groups": [
@@ -1960,18 +1948,6 @@
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "file": "Mike-malott-2023-ufc-fighter-canada.png"
-  },
-  "Mikuru Asakura": {
-    "src": "/fighters/mikuru-asakura.webp",
-    "groups": [
-      "world-ranking"
-    ],
-    "wikidataId": "Q53764960",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E6%9C%9D%E5%80%89%E6%9C%AA%E6%9D%A5_RIZIN%E7%94%B7%E7%A5%AD%E3%82%8A.png",
-    "author": "ホタテマン0010",
-    "license": "CC BY 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-    "file": "朝倉未来 RIZIN男祭り.png"
   },
   "Mirko Cro Cop": {
     "src": "/fighters/mirko-cro-cop.webp",
@@ -2508,18 +2484,6 @@
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "file": "Stipebrowns4.jpg"
-  },
-  "Szymon Kolecki": {
-    "src": "/fighters/szymon-kolecki.webp",
-    "groups": [
-      "world-ranking"
-    ],
-    "wikidataId": "Q1385467",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Szymon_Ko%C5%82ecki_(2007).jpg",
-    "author": "Sławek",
-    "license": "CC BY-SA 2.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-    "file": "Szymon Kołecki (2007).jpg"
   },
   "T.J. Dillashaw": {
     "src": "/fighters/t-j-dillashaw.webp",
