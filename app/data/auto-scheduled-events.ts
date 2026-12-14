@@ -259,14 +259,6 @@ export const AUTO_SCHEDULED_EVENTS: AutoScheduledEvent[] = [
         "section": "announced"
       },
       {
-        "left": "Marc-Andre Barriault",
-        "leftKo": "Marc-Andre Barriault",
-        "right": "Tresean Gore",
-        "rightKo": "Tresean Gore",
-        "weight": "Middleweight",
-        "section": "announced"
-      },
-      {
         "left": "Gable Steveson",
         "leftKo": "Gable Steveson",
         "right": "Terrance Chatman",
