@@ -419,13 +419,31 @@ export const AUTO_SCHEDULED_EVENTS: AutoScheduledEvent[] = [
     ]
   },
   {
-    "id": "ufcstats-2027-02-21-tbd-vs-tbd",
-    "title": "TBD vs TBD",
+    "id": "ufcstats-2027-02-21-strickland-vs-imavov",
+    "title": "Strickland vs Imavov",
     "date": "2027-02-21",
     "sourceUrl": "https://www.ufc.com/event/ufc-337",
     "startUtc": "2027-02-21T01:00:00Z",
     "prelimsUtc": "2027-02-20T23:00:00Z",
-    "venue": "Kia Center Orlando , FL United States"
+    "venue": "Kia Center Orlando , FL United States",
+    "bouts": [
+      {
+        "left": "Sean Strickland",
+        "leftKo": "Sean Strickland",
+        "right": "Nassourdine Imavov",
+        "rightKo": "Nassourdine Imavov",
+        "weight": "Middleweight Title",
+        "section": "main"
+      },
+      {
+        "left": "Jorge Masvidal",
+        "leftKo": "Jorge Masvidal",
+        "right": "Mike Perry",
+        "rightKo": "Mike Perry",
+        "weight": "Welterweight",
+        "section": "announced"
+      }
+    ]
   },
   {
     "id": "ufcstats-2027-02-28-tbd-vs-tbd",
