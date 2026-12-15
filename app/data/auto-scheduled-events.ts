@@ -45,38 +45,6 @@ export const AUTO_SCHEDULED_EVENTS: AutoScheduledEvent[] = [
         "section": "announced"
       },
       {
-        "left": "Ryan Spann",
-        "leftKo": "Ryan Spann",
-        "right": "Louie Sutherland",
-        "rightKo": "Louie Sutherland",
-        "weight": "Heavyweight",
-        "section": "announced"
-      },
-      {
-        "left": "Kennedy Nzechukwu",
-        "leftKo": "Kennedy Nzechukwu",
-        "right": "Elisha Ellison",
-        "rightKo": "Elisha Ellison",
-        "weight": "Heavyweight",
-        "section": "announced"
-      },
-      {
-        "left": "Gilbert Urbina",
-        "leftKo": "Gilbert Urbina",
-        "right": "Robert Valentin",
-        "rightKo": "Robert Valentin",
-        "weight": "Middleweight",
-        "section": "announced"
-      },
-      {
-        "left": "Alden Coria",
-        "leftKo": "Alden Coria",
-        "right": "Michael Aljarouj",
-        "rightKo": "Michael Aljarouj",
-        "weight": "Flyweight",
-        "section": "announced"
-      },
-      {
         "left": "Diego Ferreira",
         "leftKo": "Diego Ferreira",
         "right": "MarQuel Mederos",
@@ -90,30 +58,6 @@ export const AUTO_SCHEDULED_EVENTS: AutoScheduledEvent[] = [
         "right": "Piero Guaylupo",
         "rightKo": "Piero Guaylupo",
         "weight": "Lightweight",
-        "section": "announced"
-      },
-      {
-        "left": "John Garza",
-        "leftKo": "John Garza",
-        "right": "Toshiomi Kazama",
-        "rightKo": "Toshiomi Kazama",
-        "weight": "Bantamweight",
-        "section": "announced"
-      },
-      {
-        "left": "Steven Asplund",
-        "leftKo": "Steven Asplund",
-        "right": "Gokhan Saricam",
-        "rightKo": "Gokhan Saricam",
-        "weight": "Heavyweight",
-        "section": "announced"
-      },
-      {
-        "left": "Sam Hughes",
-        "leftKo": "Sam Hughes",
-        "right": "Karolina Kowalkiewicz",
-        "rightKo": "Karolina Kowalkiewicz",
-        "weight": "Women's Strawweight",
         "section": "announced"
       }
     ]
@@ -243,22 +187,6 @@ export const AUTO_SCHEDULED_EVENTS: AutoScheduledEvent[] = [
         "section": "announced"
       },
       {
-        "left": "Lance Gibson Jr.",
-        "leftKo": "Lance Gibson Jr.",
-        "right": "Michael Johnson",
-        "rightKo": "Michael Johnson",
-        "weight": "Lightweight",
-        "section": "announced"
-      },
-      {
-        "left": "Tanner Boser",
-        "leftKo": "Tanner Boser",
-        "right": "José Montanha",
-        "rightKo": "José Montanha",
-        "weight": "Heavyweight",
-        "section": "announced"
-      },
-      {
         "left": "Gable Steveson",
         "leftKo": "Gable Steveson",
         "right": "Terrance Chatman",
@@ -267,11 +195,35 @@ export const AUTO_SCHEDULED_EVENTS: AutoScheduledEvent[] = [
         "section": "announced"
       },
       {
+        "left": "Lance Gibson Jr.",
+        "leftKo": "Lance Gibson Jr.",
+        "right": "Michael Johnson",
+        "rightKo": "Michael Johnson",
+        "weight": "Lightweight",
+        "section": "announced"
+      },
+      {
+        "left": "Marc-Andre Barriault",
+        "leftKo": "Marc-Andre Barriault",
+        "right": "Tresean Gore",
+        "rightKo": "Tresean Gore",
+        "weight": "Middleweight",
+        "section": "announced"
+      },
+      {
         "left": "Serhiy Sidey",
         "leftKo": "Serhiy Sidey",
         "right": "Louis Lee Scott",
         "rightKo": "Louis Lee Scott",
         "weight": "Bantamweight",
+        "section": "announced"
+      },
+      {
+        "left": "Tanner Boser",
+        "leftKo": "Tanner Boser",
+        "right": "José Montanha",
+        "rightKo": "José Montanha",
+        "weight": "Heavyweight",
         "section": "announced"
       },
       {
@@ -433,6 +385,14 @@ export const AUTO_SCHEDULED_EVENTS: AutoScheduledEvent[] = [
         "right": "Mike Perry",
         "rightKo": "Mike Perry",
         "weight": "Welterweight",
+        "section": "announced"
+      },
+      {
+        "left": "Charles Jourdain",
+        "leftKo": "Charles Jourdain",
+        "right": "Rob Font",
+        "rightKo": "Rob Font",
+        "weight": "Bantamweight",
         "section": "announced"
       }
     ]
