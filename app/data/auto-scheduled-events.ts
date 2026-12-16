@@ -112,6 +112,14 @@ export const AUTO_SCHEDULED_EVENTS: AutoScheduledEvent[] = [
         "section": "announced"
       },
       {
+        "left": "Damian Piwowarczyk",
+        "leftKo": "Damian Piwowarczyk",
+        "right": "Felipe Franco",
+        "rightKo": "Felipe Franco",
+        "weight": "Light Heavyweight",
+        "section": "announced"
+      },
+      {
         "left": "Trent Miller",
         "leftKo": "Trent Miller",
         "right": "Nick Klein",
@@ -270,6 +278,30 @@ export const AUTO_SCHEDULED_EVENTS: AutoScheduledEvent[] = [
         "section": "announced"
       },
       {
+        "left": "Modestas Bukauskas",
+        "leftKo": "Modestas Bukauskas",
+        "right": "Jimmy Crute",
+        "rightKo": "Jimmy Crute",
+        "weight": "Light Heavyweight",
+        "section": "announced"
+      },
+      {
+        "left": "Nina Milošević",
+        "leftKo": "Nina Milošević",
+        "right": "Josiane Nunes",
+        "rightKo": "Josiane Nunes",
+        "weight": "Women's Bantamweight",
+        "section": "announced"
+      },
+      {
+        "left": "Ben Johnston",
+        "leftKo": "Ben Johnston",
+        "right": "Preston La Grange",
+        "rightKo": "Preston La Grange",
+        "weight": "Middleweight",
+        "section": "announced"
+      },
+      {
         "left": "Jonathan Micallef",
         "leftKo": "Jonathan Micallef",
         "right": "Sam Patterson",
@@ -371,8 +403,8 @@ export const AUTO_SCHEDULED_EVENTS: AutoScheduledEvent[] = [
     ]
   },
   {
-    "id": "ufcstats-2027-02-21-strickland-vs-imavov",
-    "title": "Strickland vs Imavov",
+    "id": "ufcstats-2027-02-21-strickland-vs-imavov-2",
+    "title": "Strickland vs Imavov 2",
     "date": "2027-02-21",
     "sourceUrl": "https://www.ufc.com/event/ufc-337",
     "startUtc": "2027-02-21T01:00:00Z",
@@ -396,11 +428,75 @@ export const AUTO_SCHEDULED_EVENTS: AutoScheduledEvent[] = [
         "section": "announced"
       },
       {
+        "left": "Caio Borralho",
+        "leftKo": "Caio Borralho",
+        "right": "Gregory Rodrigues",
+        "rightKo": "Gregory Rodrigues",
+        "weight": "Middleweight",
+        "section": "announced"
+      },
+      {
+        "left": "Anthony Wint",
+        "leftKo": "Anthony Wint",
+        "right": "Allen Frye Jr.",
+        "rightKo": "Allen Frye Jr.",
+        "weight": "Heavyweight",
+        "section": "announced"
+      },
+      {
         "left": "Charles Jourdain",
         "leftKo": "Charles Jourdain",
         "right": "Rob Font",
         "rightKo": "Rob Font",
         "weight": "Bantamweight",
+        "section": "announced"
+      },
+      {
+        "left": "Maycee Barber",
+        "leftKo": "Maycee Barber",
+        "right": "Carli Judice",
+        "rightKo": "Carli Judice",
+        "weight": "Women's Flyweight",
+        "section": "announced"
+      },
+      {
+        "left": "Ryan Gandra",
+        "leftKo": "Ryan Gandra",
+        "right": "Brunno Ferreira",
+        "rightKo": "Brunno Ferreira",
+        "weight": "Middleweight",
+        "section": "announced"
+      },
+      {
+        "left": "Jéssica Andrade",
+        "leftKo": "Jéssica Andrade",
+        "right": "Tina Black",
+        "rightKo": "Tina Black",
+        "weight": "Women's Strawweight",
+        "section": "announced"
+      },
+      {
+        "left": "Luis Hernandez",
+        "leftKo": "Luis Hernandez",
+        "right": "Mickey Gall",
+        "rightKo": "Mickey Gall",
+        "weight": "Middleweight",
+        "section": "announced"
+      },
+      {
+        "left": "Billy Quarantillo",
+        "leftKo": "Billy Quarantillo",
+        "right": "Adam Livingston",
+        "rightKo": "Adam Livingston",
+        "weight": "Lightweight",
+        "section": "announced"
+      },
+      {
+        "left": "Mike Davis",
+        "leftKo": "Mike Davis",
+        "right": "Richie Miranda",
+        "rightKo": "Richie Miranda",
+        "weight": "Lightweight",
         "section": "announced"
       }
     ]
