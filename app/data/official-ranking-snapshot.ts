@@ -2,7 +2,7 @@
 export type OfficialRankingSnapshot = { checkedAt: string; divisions: Record<string, { champion?: string; entries: string[] }>; mensP4p: string[]; womensP4p: string[] };
 
 export const OFFICIAL_RANKING_SNAPSHOT: OfficialRankingSnapshot = {
-  "checkedAt": "2026-12-14",
+  "checkedAt": "2026-12-16",
   "divisions": {
     "flyweight": {
       "champion": "Joshua Van",
@@ -14,8 +14,8 @@ export const OFFICIAL_RANKING_SNAPSHOT: OfficialRankingSnapshot = {
         "Lone’er Kavanagh",
         "Kyoji Horiguchi",
         "Amir Albazi",
-        "Asu Almabayev",
         "Brandon Moreno",
+        "Asu Almabayev",
         "Ramazan Temirov",
         "Sumudaerji",
         "Mitch Raposo",
@@ -67,10 +67,11 @@ export const OFFICIAL_RANKING_SNAPSHOT: OfficialRankingSnapshot = {
     "lightweight": {
       "champion": "Justin Gaethje",
       "entries": [
+        "Diego Lopes",
         "Ilia Topuria",
         "Arman Tsarukyan",
-        "Charles Oliveira",
         "Max Holloway",
+        "Charles Oliveira",
         "Paddy Pimblett",
         "Quillan Salkilld",
         "Tom Nolan",
@@ -80,8 +81,7 @@ export const OFFICIAL_RANKING_SNAPSHOT: OfficialRankingSnapshot = {
         "Grant Dawson",
         "Tofiq Musayev",
         "Rafael Fiziev",
-        "Renato Moicano",
-        "Esteban Ribovics"
+        "Renato Moicano"
       ]
     },
     "welterweight": {
@@ -148,8 +148,8 @@ export const OFFICIAL_RANKING_SNAPSHOT: OfficialRankingSnapshot = {
       "champion": "Ciryl Gane",
       "entries": [
         "Tom Aspinall",
-        "Alexander Volkov",
         "Alex Pereira",
+        "Alexander Volkov",
         "Sergei Pavlovich",
         "Josh Hokit",
         "Rizvan Kuniev",
@@ -210,13 +210,13 @@ export const OFFICIAL_RANKING_SNAPSHOT: OfficialRankingSnapshot = {
         "Joselyne Edwards",
         "Ailin Perez",
         "Luana Santos",
+        "Michelle Montague",
         "Julianna Peña",
         "Bia Mesquita",
-        "Jacqueline Cavalcanti",
-        "Michelle Montague",
         "Yana Santos",
         "Chelsea Chandler",
         "Karol Rosa",
+        "Jacqueline Cavalcanti",
         "Alice Pereira",
         "Nora Cornolle",
         "Melissa Croden",

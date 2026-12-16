@@ -29,18 +29,18 @@ export const AUTO_SCHEDULED_EVENTS: AutoScheduledEvent[] = [
         "section": "announced"
       },
       {
-        "left": "Geoff Neal",
-        "leftKo": "Geoff Neal",
-        "right": "Chris Curtis",
-        "rightKo": "Chris Curtis",
-        "weight": "Welterweight",
-        "section": "announced"
-      },
-      {
         "left": "Chidi Njokuani",
         "leftKo": "Chidi Njokuani",
         "right": "Ignacio Bahamondes",
         "rightKo": "Ignacio Bahamondes",
+        "weight": "Welterweight",
+        "section": "announced"
+      },
+      {
+        "left": "Geoff Neal",
+        "leftKo": "Geoff Neal",
+        "right": "Chris Curtis",
+        "rightKo": "Chris Curtis",
         "weight": "Welterweight",
         "section": "announced"
       },
@@ -318,6 +318,14 @@ export const AUTO_SCHEDULED_EVENTS: AutoScheduledEvent[] = [
         "right": "Carlos Vera",
         "rightKo": "Carlos Vera",
         "weight": "Bantamweight",
+        "section": "announced"
+      },
+      {
+        "left": "Manon Fiorot",
+        "leftKo": "Manon Fiorot",
+        "right": "Wang Cong",
+        "rightKo": "Wang Cong",
+        "weight": "Women's Flyweight",
         "section": "announced"
       },
       {
