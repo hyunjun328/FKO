@@ -2,7 +2,7 @@
 export type OfficialRankingSnapshot = { checkedAt: string; divisions: Record<string, { champion?: string; entries: string[] }>; mensP4p: string[]; womensP4p: string[] };
 
 export const OFFICIAL_RANKING_SNAPSHOT: OfficialRankingSnapshot = {
-  "checkedAt": "2026-12-16",
+  "checkedAt": "2026-12-17",
   "divisions": {
     "flyweight": {
       "champion": "Joshua Van",
@@ -67,10 +67,10 @@ export const OFFICIAL_RANKING_SNAPSHOT: OfficialRankingSnapshot = {
     "lightweight": {
       "champion": "Justin Gaethje",
       "entries": [
-        "Diego Lopes",
         "Ilia Topuria",
         "Arman Tsarukyan",
         "Max Holloway",
+        "Diego Lopes",
         "Charles Oliveira",
         "Paddy Pimblett",
         "Quillan Salkilld",
@@ -232,14 +232,14 @@ export const OFFICIAL_RANKING_SNAPSHOT: OfficialRankingSnapshot = {
     "Justin Gaethje",
     "Ilia Topuria",
     "Joshua Van",
-    "Sean Strickland",
     "Ciryl Gane",
     "Tom Aspinall",
-    "Merab Dvalishvili",
+    "Sean Strickland",
     "Alex Pereira",
+    "Merab Dvalishvili",
     "Khamzat Chimaev",
     "Arman Tsarukyan",
-    "Alexandre Pantoja",
+    "Diego Lopes",
     "Carlos Ulberg"
   ],
   "womensP4p": [
