@@ -436,6 +436,14 @@ export const AUTO_SCHEDULED_EVENTS: AutoScheduledEvent[] = [
         "section": "announced"
       },
       {
+        "left": "Anthony Wint",
+        "leftKo": "Anthony Wint",
+        "right": "Allen Frye Jr.",
+        "rightKo": "Allen Frye Jr.",
+        "weight": "Heavyweight",
+        "section": "announced"
+      },
+      {
         "left": "Charles Jourdain",
         "leftKo": "Charles Jourdain",
         "right": "Rob Font",
