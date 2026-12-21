@@ -276,6 +276,18 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
     "file": "Arnold Allen at UFC Fight Night 147 in London.jpg"
   },
+  "Artur Szpilka": {
+    "src": "/fighters/artur-szpilka.webp",
+    "groups": [
+      "world-ranking"
+    ],
+    "wikidataId": "Q529630",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Artur_Szpilka_(Chicago).JPG",
+    "author": "Przemek Garczarczyk",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "file": "Artur Szpilka (Chicago).JPG"
+  },
   "Asu Almabayev": {
     "src": "/fighters/asu-almabayev.webp",
     "groups": [
@@ -1686,18 +1698,6 @@
     "license": "CC BY 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
     "file": "Marc-André Barriault.png"
-  },
-  "Marcos Rogerio de Lima": {
-    "src": "/fighters/marcos-rogerio-de-lima.webp",
-    "groups": [
-      "world-ranking"
-    ],
-    "wikidataId": "Q18685656",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Marcos_Rogerio_Pezao_de_Lima.jpg",
-    "author": "Rhdesantana",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "file": "Marcos Rogerio Pezao de Lima.jpg"
   },
   "Mario Bautista": {
     "src": "/fighters/mario-bautista.webp",
