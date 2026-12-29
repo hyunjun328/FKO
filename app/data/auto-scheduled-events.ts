@@ -88,6 +88,14 @@ export const AUTO_SCHEDULED_EVENTS: AutoScheduledEvent[] = [
         "section": "announced"
       },
       {
+        "left": "Curtis Blaydes",
+        "leftKo": "Curtis Blaydes",
+        "right": "Tyrell Fortune",
+        "rightKo": "Tyrell Fortune",
+        "weight": "Heavyweight",
+        "section": "announced"
+      },
+      {
         "left": "Neil Magny",
         "leftKo": "Neil Magny",
         "right": "Daniil Donchenko",
@@ -502,13 +510,23 @@ export const AUTO_SCHEDULED_EVENTS: AutoScheduledEvent[] = [
     ]
   },
   {
-    "id": "ufcstats-2027-02-28-tbd-vs-tbd",
-    "title": "TBD vs TBD",
+    "id": "ufcstats-2027-02-28-fiziev-vs-ribovics",
+    "title": "Fiziev vs Ribovics",
     "date": "2027-02-28",
     "sourceUrl": "https://www.ufc.com/event/ufc-fight-night-february-27-2027",
     "startUtc": "2027-02-28T01:00:00Z",
     "prelimsUtc": "2027-02-27T22:00:00Z",
-    "venue": "Meta APEX Las Vegas , NV United States"
+    "venue": "Meta APEX Las Vegas , NV United States",
+    "bouts": [
+      {
+        "left": "Rafael Fiziev",
+        "leftKo": "Rafael Fiziev",
+        "right": "Esteban Ribovics",
+        "rightKo": "Esteban Ribovics",
+        "weight": "Lightweight",
+        "section": "main"
+      }
+    ]
   },
   {
     "id": "ufcstats-2027-03-07-tbd-vs-tbd",
