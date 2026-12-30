@@ -113,6 +113,18 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
     "file": "Alexander Hernandez Jan 19, 2019.jpg"
   },
+  "Alexander Shlemenko": {
+    "src": "/fighters/alexander-shlemenko.webp",
+    "groups": [
+      "world-ranking"
+    ],
+    "wikidataId": "Q4525405",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shlemenko_in_airport_after_Vianna.jpg",
+    "author": "Wikimedia Commons contributor",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "file": "Shlemenko in airport after Vianna.jpg"
+  },
   "Alexander Volkanovski": {
     "src": "/fighters/alexander-volkanovski.webp",
     "groups": [
@@ -201,6 +213,18 @@
     "license": "CC BY 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
     "file": "VR5 1744 (52868673328) (cropped).jpg"
+  },
+  "Amir Aliakbari": {
+    "src": "/fighters/amir-aliakbari.webp",
+    "groups": [
+      "world-ranking"
+    ],
+    "wikidataId": "Q471964",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Amir_Aliakbari_11.jpg",
+    "author": "M.Mahdi Dorani",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "file": "Amir Aliakbari 11.jpg"
   },
   "Anatoly Malykhin": {
     "src": "/fighters/anatoly-malykhin.webp",
@@ -1231,18 +1255,6 @@
     "license": "Public domain",
     "licenseUrl": "https://commons.wikimedia.org/wiki/File:Jean_Silva_(54451587575).jpg",
     "file": "Jean Silva (54451587575).jpg"
-  },
-  "Jimmy Crute": {
-    "src": "/fighters/jimmy-crute.webp",
-    "groups": [
-      "world-ranking"
-    ],
-    "wikidataId": "Q61483392",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jimmy_Crute_at_UFC_234_(cropped).jpg",
-    "author": "MMAnytt",
-    "license": "CC BY 3.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
-    "file": "Jimmy Crute at UFC 234 (cropped).jpg"
   },
   "Jiri Prochazka": {
     "src": "/fighters/jiri-prochazka.webp",
